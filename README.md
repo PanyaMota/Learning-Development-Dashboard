@@ -36,7 +36,7 @@ Process Excellence delivered strong knowledge gains with relatively lower traini
 PBIX Dashboard
 Clean Dataset
 
-##Future Improvements
+## Future Improvements
 • Connect to a live HRIS
 • Predict training effectiveness using machine learning
 • Department benchmarking
