@@ -33,11 +33,11 @@ Employees who completed training showed lower attrition than non-completers.
 Process Excellence delivered strong knowledge gains with relatively lower training costs.
 
 ## Files
-PBIX Dashboard
-Clean Dataset
+- PBIX Dashboard
+- Cleaned Excel Dataset
 
 ## Future Improvements
-• Connect to a live HRIS
-• Predict training effectiveness using machine learning
-• Department benchmarking
-• Individual learner drill-through
+- Connect to a live HRIS
+- Predict training effectiveness using machine learning
+- Department benchmarking
+- Individual learner drill-through
